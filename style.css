@@ -111,7 +111,7 @@ form.inq input[aria-invalid],form.inq textarea[aria-invalid]{border-color:#a33a3
 footer.site{padding-bottom:96px}
 .text-us{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:inherit}
 body.nav-open .text-us{visibility:hidden;pointer-events:none}
-.text-us-bubble{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:var(--navy);text-decoration:none;border:2px solid var(--green);border-radius:999px;padding:12px 18px 12px 14px;font-weight:800;font-size:16px;line-height:1;box-shadow:0 8px 22px rgba(6,35,78,.18);cursor:pointer}
+.text-us-bubble{position:relative;display:inline-flex;align-items:center;gap:8px;background:var(--green);color:var(--navy);text-decoration:none;border:2px solid var(--green);border-radius:999px;padding:12px 18px 12px 14px;font-weight:800;font-size:16px;line-height:1;box-shadow:0 8px 22px rgba(6,35,78,.18);cursor:pointer}
 .text-us-bubble:hover,.text-us-bubble:focus-visible{background:var(--navy);border-color:var(--navy);color:#fff}
 .text-us-bubble:focus-visible,.text-us-panel .btn:focus-visible,.text-us-close:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .text-us-bubble svg{width:22px;height:22px;flex:none}
@@ -128,11 +128,11 @@ body.nav-open .text-us{visibility:hidden;pointer-events:none}
 @media(max-width:760px){
  footer.site{padding-bottom:88px}
  main{padding-bottom:80px}
- .cta-row{padding-right:108px}
- .cta-row .btn{max-width:100%}
+ .cta-row .btn{padding:12px 18px}
  .text-us{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}
- .text-us-bubble{padding:10px 12px 10px 10px;font-size:14px;gap:6px;box-shadow:0 6px 16px rgba(6,35,78,.16)}
- .text-us-bubble svg{width:18px;height:18px}
+ .text-us-bubble{width:52px;height:52px;padding:0;justify-content:center;gap:0;box-shadow:0 6px 16px rgba(6,35,78,.16)}
+ .text-us-bubble span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .text-us-bubble svg{width:22px;height:22px}
 }
 @media(prefers-reduced-motion:reduce){
  .text-us-bubble,.text-us-panel{transition:none}
