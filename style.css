@@ -126,6 +126,7 @@ body.nav-open .text-us{visibility:hidden;pointer-events:none}
 .text-us-close{position:absolute;top:10px;right:10px;width:32px;height:32px;border:0;background:transparent;color:var(--navy);font-size:24px;line-height:1;cursor:pointer;border-radius:8px}
 .text-us-close:hover{background:var(--green-l)}
 @media(max-width:760px){
+ .hero{padding-top:36px;padding-bottom:64px}
  footer.site{padding-bottom:88px}
  main{padding-bottom:80px}
  .cta-row .btn{padding:12px 18px}
