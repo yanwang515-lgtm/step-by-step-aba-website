@@ -127,11 +127,11 @@ body.nav-open .text-us{visibility:hidden;pointer-events:none}
 .text-us-close:hover{background:var(--green-l)}
 @media(max-width:760px){
  footer.site{padding-bottom:88px}
- main{padding-bottom:28px}
- .cta-row{padding-right:118px}
- .cta-row .btn{max-width:100%;white-space:normal;text-align:center}
+ main{padding-bottom:80px}
+ .cta-row{padding-right:108px}
+ .cta-row .btn{max-width:100%}
  .text-us{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}
- .text-us-bubble{padding:10px 13px 10px 11px;font-size:14px;box-shadow:0 6px 16px rgba(6,35,78,.16)}
+ .text-us-bubble{padding:10px 12px 10px 10px;font-size:14px;gap:6px;box-shadow:0 6px 16px rgba(6,35,78,.16)}
  .text-us-bubble svg{width:18px;height:18px}
 }
 @media(prefers-reduced-motion:reduce){
