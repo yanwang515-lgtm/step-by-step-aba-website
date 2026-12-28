@@ -1,9 +1,21 @@
 (function () {
   var t = document.querySelector(".nav-toggle"), n = document.getElementById("main-nav");
-  if (t && n) t.addEventListener("click", function () {
-    var open = n.classList.toggle("open");
-    t.setAttribute("aria-expanded", open ? "true" : "false");
-  });
+  if (t && n) {
+    function setOpen(open) {
+      n.classList.toggle("open", open);
+      t.setAttribute("aria-expanded", open ? "true" : "false");
+      t.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    }
+    t.addEventListener("click", function () {
+      setOpen(!n.classList.contains("open"));
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && n.classList.contains("open")) {
+        setOpen(false);
+        t.focus();
+      }
+    });
+  }
   var f = document.getElementById("inquiry");
   if (!f) return;
   function err(id, msg) {
